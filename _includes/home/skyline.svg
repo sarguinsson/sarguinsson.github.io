@@ -1,0 +1,125 @@
+<svg viewBox="0 0 1440 490" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Girona: the coloured houses on the river Onyar, the cathedral and the old city walls" class="skyline">
+<defs>
+<pattern id="wa" width="36" height="48" patternUnits="userSpaceOnUse" y="16">
+<path d="M5 10h26v26H5z" fill="var(--shut)"/>
+<path d="M11 10h14v26H11z" fill="var(--win)"/>
+<path d="M11 22h14M18 10v26" stroke="var(--lit)" stroke-width="1.5"/>
+</pattern>
+<pattern id="wb" width="36" height="48" patternUnits="userSpaceOnUse" y="16">
+<path d="M10 6h16v32H10z" fill="var(--win)"/>
+<path d="M18 6v32" stroke="var(--lit)" stroke-width="1.5"/>
+<path d="M4 26h28M4 38h28M6 26v12M12 26v12M18 26v12M24 26v12M30 26v12" stroke="#1d1530" stroke-width="1.8"/>
+</pattern>
+<clipPath id="rv">
+<path d="M0 400h1440v90H0z"/>
+</clipPath>
+</defs>
+<path d="M0 250C220 170 420 210 640 160S1060 60 1440 150v250H0z" fill="var(--far)"/>
+<path d="M0 330C200 300 420 290 620 240S960 150 1180 158s200 20 260 40v210H0z" fill="var(--hill)"/>
+<path d="M1010 196q-12-26 0-58q12 32 0 58z" fill="var(--shut)"/>
+<path d="M1032 192q-15-33 0-74q15 41 0 74z" fill="var(--shut)"/>
+<path d="M1206 166q-10-22 0-50q10 28 0 50z" fill="var(--shut)"/>
+<path d="M1392 190q-13-30 0-66q13 36 0 66z" fill="var(--shut)"/>
+<path d="M1414 196q-10-22 0-50q10 28 0 50z" fill="var(--shut)"/>
+<path d="M1056 280V150h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8V280z" fill="var(--stone)"/>
+<path d="M1084 234V104h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8V234z" fill="var(--stone)"/>
+<path d="M1128 104h12v130h-12z" fill="var(--shade)"/>
+<path d="M1104.0 138v-14q5-9 10 0v14z" fill="var(--win)"/>
+<path d="M1296 240V110h7v-8h7v8h7v-8h7v8h7v-8h7v8h7v-8h7v8V240z" fill="var(--stone)"/>
+<path d="M1340 110h12v130h-12z" fill="var(--shade)"/>
+<path d="M1316.0 144v-14q5-9 10 0v14z" fill="var(--win)"/>
+<path d="M1176 216q-12-28 0-62q12 34 0 62z" fill="var(--shut)"/>
+<path d="M1240 218q-10-22 0-48q10 26 0 48z" fill="var(--shut)"/>
+<g transform="translate(205 0)">
+<path d="M560 400V128h118v272z" fill="var(--stone)"/>
+<path d="M560 128q59-50 118 0z" fill="var(--stone)"/>
+<path d="M652 400V112q15 6 26 16v272z" fill="var(--shade)"/>
+<circle cx="614" cy="158" r="15" fill="var(--shade)"/>
+<circle cx="614" cy="158" r="9" fill="var(--win)"/>
+<path d="M678 400V74h50v326z" fill="var(--stone)"/>
+<path d="M712 74h16v326h-16z" fill="var(--shade)"/>
+<path d="M676 74q27-44 54 0z" fill="var(--roof)"/>
+<path d="M703 52V30M697 37h12" stroke="var(--roof)" stroke-width="3"/>
+<path d="M688 124v-20q7-12 14 0v20zM688 168v-16q7-12 14 0v16z" fill="var(--win)"/>
+<path d="M466 400V150l12-58h22l12 58v250z" fill="var(--stone)"/>
+<path d="M500 92l12 58v250h-14V92z" fill="var(--shade)"/>
+<path d="M462 150h54M470 122h38" stroke="var(--shade)" stroke-width="4"/>
+</g>
+<g id="hs">
+<rect x="0" y="208" width="108" height="192" fill="var(--h0)"/>
+<rect x="0" y="208" width="108" height="192" fill="url(#wb)"/>
+<path d="M99 208h9v192h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M-3 199h114v11h-114z" fill="var(--roof)"/>
+<rect x="108" y="256" width="72" height="144" fill="var(--h1)"/>
+<rect x="108" y="256" width="72" height="144" fill="url(#wa)"/>
+<path d="M171 256h9v144h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M105 247h78v11h-78z" fill="var(--roof)"/>
+<rect x="180" y="208" width="108" height="192" fill="var(--h2)"/>
+<rect x="180" y="208" width="108" height="192" fill="url(#wa)"/>
+<path d="M279 208h9v192h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M177 199h114v11h-114z" fill="var(--roof)"/>
+<rect x="288" y="256" width="72" height="144" fill="var(--h3)"/>
+<rect x="288" y="256" width="72" height="144" fill="url(#wb)"/>
+<path d="M351 256h9v144h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M285 247h78v11h-78z" fill="var(--roof)"/>
+<rect x="360" y="208" width="72" height="192" fill="var(--h4)"/>
+<rect x="360" y="208" width="72" height="192" fill="url(#wa)"/>
+<path d="M423 208h9v192h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M357 199h78v11h-78z" fill="var(--roof)"/>
+<rect x="432" y="256" width="108" height="144" fill="var(--h5)"/>
+<rect x="432" y="256" width="108" height="144" fill="url(#wa)"/>
+<path d="M531 256h9v144h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M429 247h114v11h-114z" fill="var(--roof)"/>
+<rect x="540" y="208" width="72" height="192" fill="var(--h6)"/>
+<rect x="540" y="208" width="72" height="192" fill="url(#wb)"/>
+<path d="M603 208h9v192h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M537 199h78v11h-78z" fill="var(--roof)"/>
+<rect x="612" y="256" width="108" height="144" fill="var(--h7)"/>
+<rect x="612" y="256" width="108" height="144" fill="url(#wa)"/>
+<path d="M711 256h9v144h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M609 247h114v11h-114z" fill="var(--roof)"/>
+<rect x="720" y="208" width="72" height="192" fill="var(--h0)"/>
+<rect x="720" y="208" width="72" height="192" fill="url(#wa)"/>
+<path d="M783 208h9v192h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M717 199h78v11h-78z" fill="var(--roof)"/>
+<rect x="792" y="256" width="72" height="144" fill="var(--h1)"/>
+<rect x="792" y="256" width="72" height="144" fill="url(#wb)"/>
+<path d="M855 256h9v144h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M789 247h78v11h-78z" fill="var(--roof)"/>
+<rect x="864" y="208" width="108" height="192" fill="var(--h2)"/>
+<rect x="864" y="208" width="108" height="192" fill="url(#wa)"/>
+<path d="M963 208h9v192h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M861 199h114v11h-114z" fill="var(--roof)"/>
+<rect x="972" y="256" width="72" height="144" fill="var(--h3)"/>
+<rect x="972" y="256" width="72" height="144" fill="url(#wa)"/>
+<path d="M1035 256h9v144h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M969 247h78v11h-78z" fill="var(--roof)"/>
+<rect x="1044" y="208" width="108" height="192" fill="var(--h4)"/>
+<rect x="1044" y="208" width="108" height="192" fill="url(#wb)"/>
+<path d="M1143 208h9v192h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M1041 199h114v11h-114z" fill="var(--roof)"/>
+<rect x="1152" y="208" width="72" height="192" fill="var(--h5)"/>
+<rect x="1152" y="208" width="72" height="192" fill="url(#wa)"/>
+<path d="M1215 208h9v192h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M1149 199h78v11h-78z" fill="var(--roof)"/>
+<rect x="1224" y="256" width="72" height="144" fill="var(--h6)"/>
+<rect x="1224" y="256" width="72" height="144" fill="url(#wa)"/>
+<path d="M1287 256h9v144h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M1221 247h78v11h-78z" fill="var(--roof)"/>
+<rect x="1296" y="208" width="108" height="192" fill="var(--h7)"/>
+<rect x="1296" y="208" width="108" height="192" fill="url(#wb)"/>
+<path d="M1395 208h9v192h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M1293 199h114v11h-114z" fill="var(--roof)"/>
+<rect x="1404" y="256" width="72" height="144" fill="var(--h0)"/>
+<rect x="1404" y="256" width="72" height="144" fill="url(#wa)"/>
+<path d="M1467 256h9v144h-9z" fill="#1d1530" opacity=".14"/>
+<path d="M1401 247h78v11h-78z" fill="var(--roof)"/>
+</g>
+<path d="M0 400h1440v92H0z" fill="var(--river)"/>
+<g clip-path="url(#rv)" opacity=".3">
+<use href="#hs" transform="matrix(1 0 0 -1 0 806)"/>
+</g>
+<path d="M0 396h1440v9H0z" fill="var(--shade)"/>
+<path d="M60 430h150M300 452h210M590 428h120M690 462h190M930 436h170M1160 458h220M130 474h120" stroke="var(--river)" stroke-width="7" stroke-linecap="round"/>
+<path d="M0 482h1440v10H0z" fill="var(--river)"/>
+</svg>

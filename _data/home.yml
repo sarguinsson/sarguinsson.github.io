@@ -1,0 +1,118 @@
+# Content of the home page (layout: landing).
+# Each project picture is either `art`, a file in _includes/home/, or `image`.
+
+project_groups:
+  - projects:
+      - title: Beer Map
+        art: beer-map.svg
+        text: A web app for finding bars nearby and comparing what a beer costs in each one.
+        links:
+          - label: Open the app
+            url: https://jolly-sky-05771c003.7.azurestaticapps.net/
+      - title: Beer mapping with Python
+        image: /images/home/bars-map.png
+        alt: Map of central Girona with a coloured dot for each bar
+        text: "Where it started: every bar in Girona on a map, from the city's open data."
+        links:
+          - label: Code
+            url: https://github.com/sarguinsson/beer-mapping
+          - label: part 1
+            url: /gis/beer-mapping-part1/
+          - label: part 2
+            url: /gis/beer-mapping-part2/
+      - title: Christmas Caneló Calculator
+        art: canelo.svg
+        text: "Counts the calories in your Christmas canelons: meat, fish or vegetable."
+        links:
+          - label: Try it
+            url: https://sarguinsson.github.io/canelo-calculator/
+      - title: Smart Veggie Garden
+        art: veggie-garden.svg
+        text: A Raspberry Pi that waters and lights a grow zone in the garage, and sends a Telegram message when something looks wrong.
+      - title: Meal Planner Agents
+        art: meal-planner.svg
+        text: Photograph the fridge, the freezer and the cupboard, and AI agents write the weekly menu and the shopping list.
+      - title: Liga Femenina Endesa Scout
+        art: scout.svg
+        text: A scouting platform that gathers game data from the top Spanish women's basketball league.
+  - title: Tools for AI assistants
+    intro: Small servers that give assistants like Claude something reliable to look things up in, using the Model Context Protocol (MCP).
+    projects:
+      - title: Docs Search
+        art: docs-search.svg
+        text: Searches product documentation, so the assistant answers from the current pages. Built on Azure to cost almost nothing when idle.
+      - title: MS Project Desktop
+        art: ms-project.svg
+        text: Ask a Microsoft Project schedule what drives the finish date, what has slipped and who is overbooked. An early prototype.
+      - title: Spanish Vehicle Tax Valuation
+        art: vehicle-tax.svg
+        text: Looks up the official 2025 values used to tax second-hand vehicles in Spain.
+        links:
+          - label: On PyPI
+            url: https://pypi.org/project/spanish-vehicle-tax-valuation-mcp/
+
+coaching:
+  first_year: 2006
+  last_year: 2024
+  figures:
+    - value: 18
+      label: years, 2006 to 2024
+    - value: 21+
+      label: teams
+    - value: 3
+      label: Final Fours
+    - value: 1
+      label: championship, 2012
+  # `final_fours` lists the year each season started. `champions: true` marks a title.
+  clubs:
+    - name: Bàsquet Girona
+      from: 2019
+      to: 2024
+    - name: Club Escola Bàsquet Girona
+      from: 2012
+      to: 2019
+      final_fours:
+        - season: 2013
+        - season: 2018
+    - name: CB Vilablareix
+      from: 2014
+      to: 2015
+    - name: CB Sant Josep Girona
+      from: 2008
+      to: 2012
+      final_fours:
+        - season: 2011
+          champions: true
+    - name: Akasvayu Girona
+      from: 2006
+      to: 2008
+
+story:
+  - years: 2008 to 2012
+    title: Building engineering
+    text: at the University of Girona, with an internship in Auroville, India.
+  - years: 2012 to 2018
+    title: Building engineer,
+    text: freelance and for companies in Girona and Perpignan.
+  - years: 2013 to 2018
+    title: Software engineering
+    text: at the Open University of Catalonia, alongside work.
+  - years: 2019 to now
+    title: Software
+    text: at The Project Group, plus the side projects above.
+
+links:
+  - label: Blog archive
+    url: /archive/
+  - label: GitHub
+    url: https://github.com/sarguinsson
+  - label: GitLab
+    url: https://gitlab.com/asargatal90
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/arnau-sargatal-prat-08b9615b/
+  - label: Stack Overflow
+    url: https://stackoverflow.com/users/9783428/arnau-sargatal-prat
+  - label: Twitter
+    url: https://twitter.com/sarguinsson
+  - label: Goodreads
+    url: https://www.goodreads.com/sarguinsson

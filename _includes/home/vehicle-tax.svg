@@ -1,0 +1,15 @@
+<svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Car with a price tag" style="background: #4fb3c8">
+<path d="M0 160h400v40H0z" fill="#1d5f70"/>
+<path d="M52 150v-34q2-14 18-16l38-6 34-36q8-8 20-8h74q12 0 20 9l30 35 46 8q18 4 18 20v28z" fill="#f0503c"/>
+<path d="M52 150v-18h298v18z" fill="#b8321f"/>
+<path d="M124 94l28-30q4-4 10-4h32v34zM206 60h30q7 0 12 5l24 29h-66z" fill="#dff5f8"/>
+<circle cx="112" cy="152" r="25" fill="#1d1530"/>
+<circle cx="112" cy="152" r="10" fill="#fff"/>
+<circle cx="288" cy="152" r="25" fill="#1d1530"/>
+<circle cx="288" cy="152" r="10" fill="#fff"/>
+<g transform="rotate(12 330 50)">
+<path d="M296 28h66v44h-66l-20-22z" fill="#ffc83d"/>
+<circle cx="292" cy="50" r="5" fill="#1d1530"/>
+<path d="M344 40a13 13 0 1 0 0 20M314 46h20M314 54h18" fill="none" stroke="#1d1530" stroke-width="4"/>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+<svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Magnifying glass over a page of documentation" style="background: #5a3e9e">
+<path d="M0 176h400v24H0z" fill="#432c7d"/>
+<path d="M96 34h128l30 30v124H96z" fill="#e6dcf7" transform="translate(-26 6) rotate(-6 170 110)"/>
+<path d="M116 22h122l32 32v134H116z" fill="#fff"/>
+<path d="M238 22l32 32h-32z" fill="#cdbdec"/>
+<path d="M134 50h70" stroke="#1d1530" stroke-width="9"/>
+<path d="M134 78h116M134 98h100M134 138h112M134 158h76" stroke="#b9aecb" stroke-width="6"/>
+<path d="M134 118h108" stroke="#ffc83d" stroke-width="14"/>
+<path d="M296 150l40 38" stroke="#1d1530" stroke-width="16" stroke-linecap="round"/>
+<circle cx="268" cy="118" r="42" fill="#bfeaf0" opacity=".55"/>
+<path d="M230 118h70" stroke="#ffc83d" stroke-width="16"/>
+<circle cx="268" cy="118" r="42" fill="none" stroke="#1d1530" stroke-width="9"/>
+</svg>

@@ -1,0 +1,172 @@
+---
+# Home page. The content comes from _data/home.yml and the styles from assets/css/home.css.
+---
+{% assign home = site.data.home %}<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 | default: "en" }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    <link href="{{ '/feed.xml' | relative_url }}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
+    {% include head/custom.html %}
+    <script>
+      // Set the colours before the page draws: the visitor's choice, else their system setting.
+      (function () {
+        var saved = null;
+        try { saved = localStorage.getItem('theme'); } catch (e) {}
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&amp;family=Gabarito:wght@800&amp;display=swap">
+    <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="hero" id="top">
+      <div class="band">
+        <nav class="nav" aria-label="Main">
+          <a class="nav__name" href="#top">{{ site.title }}</a>
+          <div class="nav__links">
+            <a href="#projects">Projects</a>
+            <a href="#coaching">Coaching</a>
+            <a href="#story">Story</a>
+            <a href="{{ '/cv/' | relative_url }}">CV</a>
+            <button type="button" id="theme" hidden>Night</button>
+          </div>
+        </nav>
+        <div class="hello">
+          <h1>Hi, I'm Arnau.</h1>
+          <p>{{ page.excerpt | strip_html | strip }} This is my corner of the internet.</p>
+        </div>
+      </div>
+      {% include home/skyline.svg %}
+    </header>
+
+    <main id="main">
+      <section class="projects" id="projects">
+        <div class="band">
+          <h2>Things I build</h2>
+          <p class="lead">Most of them start with an everyday question: where is the cheapest pint, what's for dinner, how many canelons is too many?</p>
+          {% for group in home.project_groups %}
+            {% if group.title %}
+              <h3 class="group">{{ group.title }}</h3>
+              <p class="group__intro">{{ group.intro }}</p>
+            {% endif %}
+            <div class="cards">
+              {% for project in group.projects %}
+                {% assign first = project.links | first %}
+                <article class="card">
+                  {% if project.art %}
+                    {% assign art = project.art | prepend: "home/" %}
+                    {% include {{ art }} %}
+                  {% else %}
+                    <img class="art" src="{{ project.image | relative_url }}" alt="{{ project.alt | escape }}" width="600" height="500" loading="lazy">
+                  {% endif %}
+                  {% if group.title %}<h4>{% else %}<h3>{% endif %}{% if first %}<a href="{{ first.url | relative_url }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}{% if group.title %}</h4>{% else %}</h3>{% endif %}
+                  <p>{{ project.text }}
+                    {% for link in project.links %}<a href="{{ link.url | relative_url }}">{{ link.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+                </article>
+              {% endfor %}
+            </div>
+          {% endfor %}
+        </div>
+      </section>
+
+      {% assign coaching = home.coaching %}
+      {% assign span = coaching.last_year | minus: coaching.first_year %}
+      <section class="coaching" id="coaching">
+        <div class="band">
+          <h2>Eighteen years on the bench</h2>
+          <p class="lead">I have always played basketball. I started coaching at 15 and stopped in 2024, mostly with cadet and junior boys' teams in the Catalan championships.</p>
+          <dl class="figures">
+            {% for figure in coaching.figures %}
+              <div><dt>{{ figure.label }}</dt><dd>{{ figure.value }}</dd></div>
+            {% endfor %}
+          </dl>
+          <ul class="clubs">
+            {% for club in coaching.clubs %}
+              {% assign left = club.from | minus: coaching.first_year | times: 100.0 | divided_by: span %}
+              {% assign width = club.to | minus: club.from | times: 100.0 | divided_by: span %}
+              <li>
+                <div class="club"><strong>{{ club.name }}</strong><span>{{ club.from }} to {{ club.to }}</span></div>
+                <div class="track">
+                  <div class="bar" style="left: {{ left | round: 2 }}%; width: {{ width | round: 2 }}%"></div>
+                  {% for final in club.final_fours %}
+                    {% assign spot = final.season | minus: coaching.first_year | plus: 0.5 | times: 100.0 | divided_by: span | round: 2 %}
+                    {% assign ends = final.season | plus: 1 %}
+                    {% if final.champions %}{% assign result = "Final Four and champions" %}{% else %}{% assign result = "Final Four" %}{% endif %}
+                    {% capture label %}{{ result }}, {{ final.season }} to {{ ends }}{% endcapture %}
+                    {% include home/ball.svg champions=final.champions left=spot label=label %}
+                  {% endfor %}
+                </div>
+              </li>
+            {% endfor %}
+          </ul>
+          <div class="key">
+            <span>{% include home/ball.svg %} Final Four</span>
+            <span>{% include home/ball.svg champions=true %} Final Four and champions</span>
+            <a href="{{ '/coaching/' | relative_url }}">Every team, season by season</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="story" id="story">
+        <div class="band">
+          <div class="about">
+            <img src="{{ '/images/bio-photo-3.jpg' | relative_url }}" alt="Arnau's avatar, a stormtrooper helmet" width="400" height="400" loading="lazy">
+            <div>
+              <h2>From buildings to software</h2>
+              <p class="lead">I trained as a building engineer and worked as one for about six years. I studied software alongside the job, until I decided to change direction for good. Now I'm a software developer at The Project Group.</p>
+              <p><a href="{{ '/cv/' | relative_url }}">Read my CV</a></p>
+            </div>
+          </div>
+          <ol class="steps">
+            {% for step in home.story %}
+              <li><h3>{{ step.years }}</h3><p><strong>{{ step.title }}</strong> {{ step.text }}</p></li>
+            {% endfor %}
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="band">
+        <div>
+          <h2>Come and say hi</h2>
+          <p>{{ site.author.name }}, Girona</p>
+          <p class="credit">Bar map: Stamen Toner, data from OpenStreetMap and Girona Open Data.</p>
+        </div>
+        <nav aria-label="Elsewhere">
+          {% for link in home.links %}<a href="{{ link.url | relative_url }}">{{ link.label }}</a>{% endfor %}
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var button = document.getElementById('theme');
+        var system = matchMedia('(prefers-color-scheme: dark)');
+        function show(theme) {
+          root.dataset.theme = theme;
+          button.textContent = theme === 'dark' ? 'Day' : 'Night';
+        }
+        show(root.dataset.theme);
+        button.hidden = false;
+        button.addEventListener('click', function () {
+          var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+          show(next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+        });
+        system.addEventListener('change', function (event) {
+          var saved = null;
+          try { saved = localStorage.getItem('theme'); } catch (e) {}
+          if (!saved) show(event.matches ? 'dark' : 'light');
+        });
+      })();
+    </script>
+  </body>
+</html>

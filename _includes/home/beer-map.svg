@@ -1,0 +1,11 @@
+<svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Glass of beer beside a map pin" style="background: #f47b63">
+<path d="M0 172h400v28H0z" fill="#c94f3c"/>
+<path d="M112 46h84l-9 134h-66z" fill="#ffc83d"/>
+<path d="M176 46h20l-9 134h-18z" fill="#e99a1c"/>
+<path d="M134 76l4 84" stroke="#ffe08a" stroke-width="8" stroke-linecap="round"/>
+<path d="M106 54q-10-24 14-28 8-18 30-10 18-12 32 4 26 0 20 30 0 12-12 10-6 14-18 2-12 10-24 0-10 14-22 2-14 6-20-10z" fill="#fff"/>
+<path d="M280 172q-46-54-46-88a46 46 0 0 1 92 0q0 34-46 88z" fill="#0e5c66"/>
+<path d="M280 172q46-54 46-88a46 46 0 0 0-46-46q26 14 26 46 0 34-26 88z" fill="#0a444c"/>
+<circle cx="280" cy="84" r="27" fill="#fff"/>
+<path d="M290 73a14 14 0 1 0 0 22M258 80h20M258 89h18" fill="none" stroke="#1d1530" stroke-width="4.5"/>
+</svg>

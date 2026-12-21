@@ -1,0 +1,14 @@
+<svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Open fridge with food" style="background: #ffb3a1">
+<path d="M130 14h150v176H130z" fill="#fff"/>
+<path d="M142 26h126v152H142z" fill="#cfeef2"/>
+<path d="M142 78h126M142 128h126" stroke="#fff" stroke-width="7"/>
+<path d="M280 14l66 14v154l-66 8z" fill="#e6e0ee"/>
+<path d="M290 60l46 6v12l-46-4zM290 118l46 2v12l-46 0z" fill="#fff"/>
+<path d="M156 42h22v32h-22z" fill="#0e5c66"/>
+<circle cx="208" cy="60" r="14" fill="#f0503c"/>
+<circle cx="240" cy="60" r="14" fill="#f47b20"/>
+<path d="M154 124q4-28 30-28t30 28z" fill="#37a866"/>
+<path d="M226 92h30v32h-30z" fill="#ffc83d"/>
+<path d="M156 150h44v24h-44zM212 150h44v24h-44z" fill="#8fd0d8"/>
+<path d="M0 190h400v10H0z" fill="#e98a74"/>
+</svg>
