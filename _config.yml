@@ -104,7 +104,7 @@ analytics:
 author:
   name: "Arnau Sargatal Prat"
   avatar: "./images/bio-photo-3.jpg"
-  bio: "Software Developer in <a style='color: black;' href='https://www.theprojectgroup.com/en/'>The Project Group</a> & Basketball coach at <a style='color: black;' href='https://basquetgirona.com/'>Bàsquet Girona</a>"
+  bio: "Software developer and product owner at <a style='color: black;' href='https://www.theprojectgroup.com/en/'>The Project Group</a>"
   location: "Girona, Catalunya"
   employer: "The Project Group"
   #pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
