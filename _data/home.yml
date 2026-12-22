@@ -51,42 +51,6 @@ project_groups:
           - label: On PyPI
             url: https://pypi.org/project/spanish-vehicle-tax-valuation-mcp/
 
-coaching:
-  first_year: 2006
-  last_year: 2024
-  figures:
-    - value: 18
-      label: years, 2006 to 2024
-    - value: 21+
-      label: teams
-    - value: 3
-      label: Final Fours
-    - value: 1
-      label: championship, 2012
-  # `final_fours` lists the year each season started. `champions: true` marks a title.
-  clubs:
-    - name: Bàsquet Girona
-      from: 2019
-      to: 2024
-    - name: Club Escola Bàsquet Girona
-      from: 2012
-      to: 2019
-      final_fours:
-        - season: 2013
-        - season: 2018
-    - name: CB Vilablareix
-      from: 2014
-      to: 2015
-    - name: CB Sant Josep Girona
-      from: 2008
-      to: 2012
-      final_fours:
-        - season: 2011
-          champions: true
-    - name: Akasvayu Girona
-      from: 2006
-      to: 2008
-
 story:
   - years: 2008 to 2012
     title: Building engineering

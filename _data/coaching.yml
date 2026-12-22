@@ -1,0 +1,122 @@
+# Coaching history, shown on the home page and on /coaching/.
+
+first_year: 2006
+last_year: 2024
+figures:
+  - value: 18
+    label: years, 2006 to 2024
+  - value: 21+
+    label: teams
+  - value: 3
+    label: Final Fours
+  - value: 1
+    label: championship, 2012
+# `final_fours` lists the year each season started. `champions: true` marks a title.
+clubs:
+  - name: Bàsquet Girona
+    from: 2019
+    to: 2024
+  - name: Club Escola Bàsquet Girona
+    from: 2012
+    to: 2019
+    final_fours:
+      - season: 2013
+      - season: 2018
+  - name: CB Vilablareix
+    from: 2014
+    to: 2015
+  - name: CB Sant Josep Girona
+    from: 2008
+    to: 2012
+    final_fours:
+      - season: 2011
+        champions: true
+  - name: Akasvayu Girona
+    from: 2006
+    to: 2008
+
+# Every team, newest first. `result` is optional.
+seasons:
+  - years: 2023 to 2024
+    teams:
+      - club: Bàsquet Girona
+  - years: 2022 to 2023
+    teams:
+      - club: Bàsquet Girona
+  - years: 2021 to 2022
+    teams:
+      - club: Bàsquet Girona
+        competition: Campionat de Catalunya Cadet Masculí 1r. Any
+  - years: 2020 to 2021
+    teams:
+      - club: Bàsquet Girona
+        competition: Campionat de Catalunya Cadet Masculí Preferent
+  - years: 2019 to 2020
+    teams:
+      - club: Bàsquet Girona
+        competition: Campionat de Catalunya Cadet Masculí 1r. Any
+  - years: 2018 to 2019
+    teams:
+      - club: Club Escola Bàsquet Girona
+        competition: Campionat de Catalunya Junior Masculí Interterritorial
+        result: Final Four
+  - years: 2017 to 2018
+    teams:
+      - club: Club Escola Bàsquet Girona
+        competition: Campionat de Catalunya Junior Masculí 1r. Any
+  - years: 2016 to 2017
+    teams:
+      - club: Club Escola Bàsquet Girona
+        competition: Campionat de Catalunya Junior Masculí Nivell A
+  - years: 2015 to 2016
+    teams:
+      - club: Club Escola Bàsquet Girona
+        competition: Campionat de Catalunya Cadet Masculí Interterritorial
+  - years: 2014 to 2015
+    teams:
+      - club: Club Escola Bàsquet Girona
+        competition: Campionat de Catalunya Cadet Masculí Preferent
+      - club: CB Vilablareix
+        competition: Campionat de Catalunya Tercera Categoria Masculina
+  - years: 2013 to 2014
+    teams:
+      - club: Club Escola Bàsquet Girona
+        competition: Campionat de Catalunya Junior Masculí Interterritorial
+        result: Final Four
+      - club: Club Escola Bàsquet Girona
+        competition: Campionat de Catalunya Cadet Masculí 1r. Any
+  - years: 2012 to 2013
+    teams:
+      - club: Club Escola Bàsquet Girona
+        competition: Campionat Territorial Mini Masculí Girona
+  - years: 2011 to 2012
+    teams:
+      - club: Club Bàsquet Sant Josep Girona
+        competition: Campionat de Catalunya Cadet Masculí 1r. Any
+        result: Final Four and champions
+      - club: Club Bàsquet Sant Josep Girona
+        competition: Campionat Territorial Mini Masculí Girona
+  - years: 2010 to 2011
+    teams:
+      - club: Club Bàsquet Sant Josep Girona
+        competition: Campionat de Catalunya Cadet Masculí Preferent
+      - club: Club Bàsquet Sant Josep Girona
+        competition: Campionat Territorial Pre-Mini Masculí Girona
+  - years: 2009 to 2010
+    teams:
+      - club: Club Bàsquet Sant Josep Girona
+        competition: Campionat Territorial Mini Masculí Girona
+  - years: 2008 to 2009
+    teams:
+      - club: Club Bàsquet Sant Josep Girona
+        competition: Campionat de Catalunya Infantil Masculí Preferent
+      - club: Club Bàsquet Sant Josep Girona
+        competition: Campionat Territorial Mini Masculí Girona
+  - years: 2007 to 2008
+    teams:
+      - club: Akasvayu Girona
+        competition: Campionat Territorial Pre-Mini Masculí Girona
+  - years: 2006 to 2007
+    teams:
+      - club: Akasvayu Girona
+        competition: Campionat Territorial Mini Masculí Girona

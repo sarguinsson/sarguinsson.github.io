@@ -131,3 +131,32 @@ section { padding-block: clamp(48px, 6vw, 88px); }
 .foot .credit { margin-top: 6px; font-size: 14px; opacity: 0.8; }
 .foot nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .foot nav a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+
+/* Inner pages (layout: spot) */
+.hero--page .hello { max-width: 720px; padding: clamp(20px, 3vw, 40px) 0 clamp(8px, 1vw, 16px); }
+.hero--page .hello h1 { font-size: clamp(40px, 5vw, 64px); }
+.hero--page .hello p { max-width: 34em; }
+.hero--page .skyline { height: clamp(150px, 20.6vw, 380px); margin-top: 0; }
+.nav [aria-current] { text-decoration: underline; text-decoration-thickness: 3px; }
+.after-title { margin-top: clamp(28px, 3vw, 44px); }
+.rows { padding: 0; list-style: none; }
+.rows li { display: flex; flex-wrap: wrap; gap: 6px 24px; padding-block: 18px; border-top: 2px solid color-mix(in srgb, currentColor 25%, transparent); }
+.rows h3 { flex: 0 0 200px; line-height: 1.2; }
+.rows li > div { flex: 1 1 300px; display: grid; gap: 14px; }
+.rows p strong, .rows p > span { display: block; text-wrap: pretty; }
+.rows p .result { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-weight: 700; }
+.rows--stacked h3, .rows--stacked li > div { flex-basis: 100%; }
+.columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 48px clamp(32px, 6vw, 96px); }
+.skills { background: var(--river); color: #fff; }
+.pairs { margin-bottom: 0; }
+.pairs div { display: flex; flex-wrap: wrap; gap: 2px 24px; padding-block: 14px; border-top: 2px solid color-mix(in srgb, currentColor 25%, transparent); }
+.pairs dt { flex: 0 0 170px; font-weight: 700; }
+.pairs dd { flex: 1 1 220px; font: inherit; letter-spacing: normal; text-wrap: pretty; }
+.plain { margin: 24px 0; padding-left: 1.2em; font-size: 18px; }
+.plain li { margin-block: 8px; }
+.plain + p a { font-weight: 700; }
+
+@media print {
+  .nav, .skyline, .foot, .skip { display: none; }
+  .hero, section { padding-block: 12px; background: none; color: #000; }
+}

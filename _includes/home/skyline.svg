@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1440 490" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Girona: the coloured houses on the river Onyar, the cathedral and the old city walls" class="skyline">
+<svg viewBox="{{ include.view | default: '0 0 1440 490' }}" preserveAspectRatio="xMidYMax slice" {% if include.houses_only %}aria-hidden="true"{% else %}role="img"{% endif %} aria-label="Girona: the coloured houses on the river Onyar, the cathedral and the old city walls" class="skyline">
 <defs>
 <pattern id="wa" width="36" height="48" patternUnits="userSpaceOnUse" y="16">
 <path d="M5 10h26v26H5z" fill="var(--shut)"/>
@@ -14,6 +14,7 @@
 <path d="M0 400h1440v90H0z"/>
 </clipPath>
 </defs>
+{% unless include.houses_only %}
 <path d="M0 250C220 170 420 210 640 160S1060 60 1440 150v250H0z" fill="var(--far)"/>
 <path d="M0 330C200 300 420 290 620 240S960 150 1180 158s200 20 260 40v210H0z" fill="var(--hill)"/>
 <path d="M1010 196q-12-26 0-58q12 32 0 58z" fill="var(--shut)"/>
@@ -45,6 +46,7 @@
 <path d="M500 92l12 58v250h-14V92z" fill="var(--shade)"/>
 <path d="M462 150h54M470 122h38" stroke="var(--shade)" stroke-width="4"/>
 </g>
+{% endunless %}
 <g id="hs">
 <rect x="0" y="208" width="108" height="192" fill="var(--h0)"/>
 <rect x="0" y="208" width="108" height="192" fill="url(#wb)"/>
