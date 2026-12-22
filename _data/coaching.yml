@@ -5,7 +5,7 @@ last_year: 2024
 figures:
   - value: 18
     label: years, 2006 to 2024
-  - value: 21+
+  - value: 21
     label: teams
   - value: 3
     label: Final Fours
@@ -35,14 +35,17 @@ clubs:
     from: 2006
     to: 2008
 
-# Every team, newest first. `result` is optional.
+# Every season, newest first. Use `competition` for a team coached, or `role` for
+# another job at the club. `result` is optional.
 seasons:
   - years: 2023 to 2024
     teams:
       - club: Bàsquet Girona
+        role: Coordinator of the U15 and U16 teams
   - years: 2022 to 2023
     teams:
       - club: Bàsquet Girona
+        role: Coordinator of the U15 and U16 teams
   - years: 2021 to 2022
     teams:
       - club: Bàsquet Girona
