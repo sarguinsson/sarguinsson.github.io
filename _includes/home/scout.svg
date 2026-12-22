@@ -1,0 +1,16 @@
+<svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Shot chart on a basketball court" style="background: #e8743b">
+<path d="M60-10v90a140 112 0 0 0 280 0v-90M150-10v96h100v-96M150 86a50 40 0 0 0 100 0" fill="none" stroke="#fff" stroke-width="5"/>
+<path d="M176 14h48" stroke="#1d1530" stroke-width="6"/>
+<circle cx="200" cy="26" r="10" fill="none" stroke="#1d1530" stroke-width="4"/>
+<circle cx="182" cy="52" r="9" fill="#ffc83d" stroke="#1d1530" stroke-width="3"/>
+<circle cx="216" cy="58" r="9" fill="#ffc83d" stroke="#1d1530" stroke-width="3"/>
+<circle cx="204" cy="96" r="9" fill="#ffc83d" stroke="#1d1530" stroke-width="3"/>
+<circle cx="84" cy="40" r="9" fill="#fff" stroke="#1d1530" stroke-width="3"/>
+<circle cx="108" cy="132" r="9" fill="#ffc83d" stroke="#1d1530" stroke-width="3"/>
+<circle cx="150" cy="172" r="9" fill="#fff" stroke="#1d1530" stroke-width="3"/>
+<circle cx="236" cy="182" r="9" fill="#ffc83d" stroke="#1d1530" stroke-width="3"/>
+<circle cx="300" cy="140" r="9" fill="#fff" stroke="#1d1530" stroke-width="3"/>
+<circle cx="318" cy="60" r="9" fill="#ffc83d" stroke="#1d1530" stroke-width="3"/>
+<circle cx="278" cy="74" r="9" fill="#fff" stroke="#1d1530" stroke-width="3"/>
+<circle cx="126" cy="84" r="9" fill="#fff" stroke="#1d1530" stroke-width="3"/>
+</svg>

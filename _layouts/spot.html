@@ -1,0 +1,28 @@
+---
+# Inner pages in the style of the home page, such as the CV and coaching pages.
+---
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 | default: "en" }}">
+  <head>
+    {% include home/head.html %}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="hero hero--page">
+      <div class="band">
+        {% include home/nav.html %}
+        <div class="hello">
+          <h1>{{ page.title }}</h1>
+          <p>{{ page.excerpt | strip_html | strip }}</p>
+        </div>
+      </div>
+      {% include home/skyline.svg houses_only=true view="0 194 1440 296" %}
+    </header>
+
+    <main id="main">
+      {{ content }}
+    </main>
+
+    {% include home/foot.html %}
+  </body>
+</html>

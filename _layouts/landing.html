@@ -1,0 +1,81 @@
+---
+# Home page. The content comes from _data/home.yml and the styles from assets/css/home.css.
+---
+{% assign home = site.data.home %}<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 | default: "en" }}">
+  <head>
+    {% include home/head.html %}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="hero" id="top">
+      <div class="band">
+        {% include home/nav.html %}
+        <div class="hello">
+          <h1>Hi, I'm Arnau.</h1>
+          <p>{{ page.excerpt | strip_html | strip }} This is my corner of the internet.</p>
+        </div>
+      </div>
+      {% include home/skyline.svg %}
+    </header>
+
+    <main id="main">
+      <section class="projects" id="projects">
+        <div class="band">
+          <h2>Things I build</h2>
+          <p class="lead">Most of them start with an everyday question: where is the cheapest pint, what's for dinner, how many canelons is too many?</p>
+          {% for group in home.project_groups %}
+            {% if group.title %}
+              <h3 class="group">{{ group.title }}</h3>
+              <p class="group__intro">{{ group.intro }}</p>
+            {% endif %}
+            <div class="cards">
+              {% for project in group.projects %}
+                {% assign first = project.links | first %}
+                <article class="card">
+                  {% if project.art %}
+                    {% assign art = project.art | prepend: "home/" %}
+                    {% include {{ art }} %}
+                  {% else %}
+                    <img class="art" src="{{ project.image | relative_url }}" alt="{{ project.alt | escape }}" width="600" height="500" loading="lazy">
+                  {% endif %}
+                  {% if group.title %}<h4>{% else %}<h3>{% endif %}{% if first %}<a href="{{ first.url | relative_url }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}{% if group.title %}</h4>{% else %}</h3>{% endif %}
+                  <p>{{ project.text }}
+                    {% for link in project.links %}<a href="{{ link.url | relative_url }}">{{ link.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+                </article>
+              {% endfor %}
+            </div>
+          {% endfor %}
+        </div>
+      </section>
+
+      <section class="coaching" id="coaching">
+        <div class="band">
+          <h2>Eighteen years on the bench</h2>
+          <p class="lead">I have always played basketball. I started coaching at 15 and stopped in 2024, mostly with cadet and junior boys' teams in the Catalan championships.</p>
+          {% include home/timeline.html more=true %}
+        </div>
+      </section>
+
+      <section class="story" id="story">
+        <div class="band">
+          <div class="about">
+            <img src="{{ '/images/bio-photo-3.jpg' | relative_url }}" alt="Arnau's avatar, a stormtrooper helmet" width="400" height="400" loading="lazy">
+            <div>
+              <h2>From buildings to software</h2>
+              <p class="lead">I trained as a building engineer and worked as one for about six years. I studied software alongside the job, until I decided to change direction for good. Now I'm a software developer and product owner at The Project Group.</p>
+              <p><a href="{{ '/cv/' | relative_url }}">Read my CV</a></p>
+            </div>
+          </div>
+          <ol class="steps">
+            {% for step in home.story %}
+              <li><h3>{{ step.years }}</h3><p><strong>{{ step.title }}</strong> {{ step.text }}</p></li>
+            {% endfor %}
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    {% include home/foot.html credit=true %}
+  </body>
+</html>

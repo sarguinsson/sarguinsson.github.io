@@ -1,0 +1,35 @@
+---
+permalink: /coaching/
+layout: spot
+title: "Coaching"
+excerpt: "I started coaching basketball at 15 and stopped in 2024. These are the clubs and teams from 2006 on."
+---
+<section class="coaching">
+  <div class="band">
+    <h2>Club by club</h2>
+    <div class="after-title">{% include home/timeline.html %}</div>
+  </div>
+</section>
+<section class="story">
+  <div class="band">
+    <h2>Season by season</h2>
+    <ol class="rows after-title">
+      {% for season in site.data.coaching.seasons %}
+        <li>
+          <h3>{{ season.years }}</h3>
+          <div>
+            {% for team in season.teams %}
+              <p><strong>{{ team.club }}</strong>
+                {% if team.role %}<span>{{ team.role }}</span>{% endif %}
+                {% if team.competition %}<span lang="ca">{{ team.competition }}</span>{% endif %}
+                {% if team.result %}
+                  {% if team.result contains "champions" %}{% assign won = true %}{% else %}{% assign won = false %}{% endif %}
+                  <span class="result">{% include home/ball.svg champions=won %} {{ team.result }}</span>
+                {% endif %}</p>
+            {% endfor %}
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>

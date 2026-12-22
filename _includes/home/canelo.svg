@@ -1,0 +1,21 @@
+<svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Baking dish of canelons" style="background: #ffc83d">
+<path d="M0 158h400v42H0z" fill="#e9a820"/>
+<g transform="translate(78 0)">
+<rect x="0" y="88" width="74" height="62" rx="26" fill="#f3c169"/>
+<path d="M0 114a26 26 0 0 1 26-26h22a26 26 0 0 1 26 26q-9 16-18 4-10 20-20 2-9 16-18 0-10 10-18-6z" fill="#fff4d6"/>
+<path d="M20 98l10 5M44 96l9 7M32 106l6-3" stroke="#d9772b" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(162 0)">
+<rect x="0" y="88" width="74" height="62" rx="26" fill="#f3c169"/>
+<path d="M0 114a26 26 0 0 1 26-26h22a26 26 0 0 1 26 26q-9 16-18 4-10 20-20 2-9 16-18 0-10 10-18-6z" fill="#fff4d6"/>
+<path d="M20 98l10 5M44 96l9 7M32 106l6-3" stroke="#d9772b" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(246 0)">
+<rect x="0" y="88" width="74" height="62" rx="26" fill="#f3c169"/>
+<path d="M0 114a26 26 0 0 1 26-26h22a26 26 0 0 1 26 26q-9 16-18 4-10 20-20 2-9 16-18 0-10 10-18-6z" fill="#fff4d6"/>
+<path d="M20 98l10 5M44 96l9 7M32 106l6-3" stroke="#d9772b" stroke-width="5" stroke-linecap="round"/>
+</g>
+<path d="M54 128h292l-16 46q-3 8-12 8H82q-9 0-12-8z" fill="#d9432f"/>
+<path d="M46 122h308v12H46z" fill="#f0503c"/>
+<path d="M130 70q-10-14 0-26t0-24M200 66q-10-14 0-26t0-24M270 70q-10-14 0-26t0-24" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+</svg>

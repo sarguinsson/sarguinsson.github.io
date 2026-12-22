@@ -1,0 +1,31 @@
+{% assign coaching = site.data.coaching %}
+{% assign span = coaching.last_year | minus: coaching.first_year %}
+<dl class="figures">
+  {% for figure in coaching.figures %}
+    <div><dt>{{ figure.label }}</dt><dd>{{ figure.value }}</dd></div>
+  {% endfor %}
+</dl>
+<ul class="clubs">
+  {% for club in coaching.clubs %}
+    {% assign left = club.from | minus: coaching.first_year | times: 100.0 | divided_by: span %}
+    {% assign width = club.to | minus: club.from | times: 100.0 | divided_by: span %}
+    <li>
+      <div class="club"><strong>{{ club.name }}</strong><span>{{ club.from }} to {{ club.to }}</span></div>
+      <div class="track">
+        <div class="bar" style="left: {{ left | round: 2 }}%; width: {{ width | round: 2 }}%"></div>
+        {% for final in club.final_fours %}
+          {% assign spot = final.season | minus: coaching.first_year | plus: 0.5 | times: 100.0 | divided_by: span | round: 2 %}
+          {% assign ends = final.season | plus: 1 %}
+          {% if final.champions %}{% assign result = "Final Four and champions" %}{% else %}{% assign result = "Final Four" %}{% endif %}
+          {% capture label %}{{ result }}, {{ final.season }} to {{ ends }}{% endcapture %}
+          {% include home/ball.svg champions=final.champions left=spot label=label %}
+        {% endfor %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>
+<div class="key">
+  <span>{% include home/ball.svg %} Final Four</span>
+  <span>{% include home/ball.svg champions=true %} Final Four and champions</span>
+  {% if include.more %}<a href="{{ '/coaching/' | relative_url }}">Every team, season by season</a>{% endif %}
+</div>

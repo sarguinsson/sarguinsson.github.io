@@ -1,0 +1,58 @@
+---
+permalink: /cv/
+layout: spot
+title: "Curriculum vitae"
+excerpt: "Software developer and product owner at The Project Group, and a building engineer before that."
+---
+{% assign cv = site.data.cv %}
+<section>
+  <div class="band">
+    <h2>Experience</h2>
+    <ol class="rows after-title">
+      {% for job in cv.experience %}
+        <li><h3>{{ job.years }}</h3><div><p><strong>{{ job.role }}</strong> <span>{{ job.place }}</span></p></div></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+<section class="story">
+  <div class="band columns">
+    <div>
+      <h2>Education</h2>
+      <ol class="rows rows--stacked after-title">
+        {% for study in cv.education %}
+          <li><h3>{{ study.years }}</h3><div><p><strong>{{ study.title }}</strong> <span>{{ study.place }}</span></p></div></li>
+        {% endfor %}
+      </ol>
+    </div>
+    <div>
+      <h2>Languages</h2>
+      <dl class="pairs after-title">
+        {% for language in cv.languages %}
+          <div><dt>{{ language.name }}</dt><dd>{{ language.level }}</dd></div>
+        {% endfor %}
+      </dl>
+    </div>
+  </div>
+</section>
+<section class="skills">
+  <div class="band">
+    <h2>Software skills</h2>
+    <dl class="pairs after-title">
+      {% for skill in cv.skills %}
+        <div><dt>{{ skill.name }}</dt><dd>{{ skill.items }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+</section>
+<section>
+  <div class="band">
+    <h2>Interests and more</h2>
+    <ul class="plain">
+      {% for item in cv.more %}
+        <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+    <p><a href="{{ '/' | relative_url }}#projects">See what I build</a></p>
+  </div>
+</section>

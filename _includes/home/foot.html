@@ -1,0 +1,36 @@
+<footer class="foot">
+  <div class="band">
+    <div>
+      <h2>Come and say hi</h2>
+      <p>{{ site.author.name }}, Girona</p>
+      {% if include.credit %}<p class="credit">Bar map: Stamen Toner, data from OpenStreetMap and Girona Open Data.</p>{% endif %}
+    </div>
+    <nav aria-label="Elsewhere">
+      {% for link in site.data.home.links %}<a href="{{ link.url | relative_url }}">{{ link.label }}</a>{% endfor %}
+    </nav>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var button = document.getElementById('theme');
+    var system = matchMedia('(prefers-color-scheme: dark)');
+    function show(theme) {
+      root.dataset.theme = theme;
+      button.textContent = theme === 'dark' ? 'Day' : 'Night';
+    }
+    show(root.dataset.theme);
+    button.hidden = false;
+    button.addEventListener('click', function () {
+      var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      show(next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+    system.addEventListener('change', function (event) {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      if (!saved) show(event.matches ? 'dark' : 'light');
+    });
+  })();
+</script>

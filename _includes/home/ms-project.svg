@@ -1,0 +1,9 @@
+<svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Project schedule with the critical path highlighted" style="background: #8fd3b6">
+<path d="M50 20h300v164H50z" fill="#fff"/>
+<path d="M50 20h300v26H50z" fill="#0e5c66"/>
+<path d="M125 46v138M200 46v138M275 46v138" stroke="#d8e6e2" stroke-width="3"/>
+<path d="M66 58h72v18H66zM138 84h74v18h-74zM212 136h84v18h-84z" fill="#f0503c"/>
+<path d="M96 110h64v18H96zM166 162h70v14h-70z" fill="#4fb3c8"/>
+<path d="M138 67h10v14M212 93h12v40M296 145h22v14" fill="none" stroke="#1d1530" stroke-width="3.5"/>
+<path d="M318 156l11 11-11 11-11-11z" fill="#ffc83d" stroke="#1d1530" stroke-width="3"/>
+</svg>

@@ -1,0 +1,63 @@
+# Content of the CV page (/cv/). Contact details are left out on purpose: the page is public.
+
+experience:
+  - years: 2019 to now
+    role: Software developer and product owner
+    place: The Project Group Informationstechnologie GmbH
+  - years: 2018 to 2019
+    role: Junior CRM consultant
+    place: Birchman Group, VISEO
+  - years: 2016 to 2018
+    role: Technical architect
+    place: Citylift Ascensors SA
+  - years: 2015 to 2016
+    role: Technical architect (maître d'oeuvre)
+    place: EPC SARL, Perpignan
+  - years: 2015 to 2016
+    role: Technical architect (maître d'oeuvre)
+    place: CIME SARL, Perpignan
+  - years: 2014
+    role: Software engineering intern
+    place: Miquel Alimentació Grup SA
+  - years: 2013
+    role: Technical architect
+    place: Estudi d'Arquitectura R. Fina
+  - years: 2012
+    role: Technical architecture intern
+    place: Buildaur, Auroville, India
+
+education:
+  - years: 2013 to 2018
+    title: Degree in Software Engineering
+    place: Universitat Oberta de Catalunya
+  - years: 2008 to 2012
+    title: Diploma in Building Engineering
+    place: Escola Politècnica Superior, Girona
+
+languages:
+  - name: Catalan
+    level: Native
+  - name: Spanish
+    level: Native
+  - name: English
+    level: Very fluent (B2)
+  - name: French
+    level: Medium
+
+skills:
+  - name: Programming
+    items: JavaScript (Ext JS, React), SQL, Python, Django, R, C#, C++, HTML5, CSS3, Batch
+  - name: Databases
+    items: SQL Server (SSMS), Oracle SQL Developer, SQLite Studio, MongoDB
+  - name: Tools
+    items: Visual Studio, VS Code, PyCharm, Git, TeamCity, Tableau, Power BI, Siebel Tools
+  - name: Project types
+    items: Portfolio, resource and project management, pharma, paper industry, banking (loyalty)
+  - name: Ways of working
+    items: Scrum (PSM I)
+
+more:
+  - Web applications for collecting, managing and visualising data.
+  - Data analytics, from machine learning and big data to BI and AI.
+  - A talk on sustainable architecture in India at the ECO.SI fair in Girona.
+  - Driving licences B, A and A1.

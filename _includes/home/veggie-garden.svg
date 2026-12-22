@@ -1,0 +1,21 @@
+<svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Seedlings under a grow light" style="background: #2a1f63">
+<path d="M96 40h208l44 144H52z" fill="#ff8fd0" opacity=".35"/>
+<path d="M96 22h208v18H96z" fill="#fff"/>
+<path d="M150 0v22M250 0v22" stroke="#fff" stroke-width="4"/>
+<path d="M110 150V104" stroke="#1f7a4d" stroke-width="6"/>
+<path d="M110 112q-34-4-36-34 32 0 36 34zM110 106q34-4 38-36-34 0-38 36z" fill="#37a866"/>
+<path d="M110 106q34-4 38-36-20 12-38 36z" fill="#1f7a4d"/>
+<path d="M82 146h56l-8 38h-40z" fill="#d9432f"/>
+<path d="M120 146h18l-8 38h-16z" fill="#a82f22"/>
+<path d="M200 150V84" stroke="#1f7a4d" stroke-width="6"/>
+<path d="M200 92q-34-4-36-34 32 0 36 34zM200 86q34-4 38-36-34 0-38 36z" fill="#37a866"/>
+<path d="M200 86q34-4 38-36-20 12-38 36z" fill="#1f7a4d"/>
+<path d="M172 146h56l-8 38h-40z" fill="#d9432f"/>
+<path d="M210 146h18l-8 38h-16z" fill="#a82f22"/>
+<path d="M290 150V114" stroke="#1f7a4d" stroke-width="6"/>
+<path d="M290 122q-34-4-36-34 32 0 36 34zM290 116q34-4 38-36-34 0-38 36z" fill="#37a866"/>
+<path d="M290 116q34-4 38-36-20 12-38 36z" fill="#1f7a4d"/>
+<path d="M262 146h56l-8 38h-40z" fill="#d9432f"/>
+<path d="M300 146h18l-8 38h-16z" fill="#a82f22"/>
+<path d="M0 184h400v16H0z" fill="#171040"/>
+</svg>
