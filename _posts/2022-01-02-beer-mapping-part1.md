@@ -9,21 +9,21 @@ tags:
 toc: true
 ---
 
-Recently, talking with friends and beer in hand, raise the topic about pint or "canya" price in relation to bar locations in our hometown Girona. So I decided to start a little research on this topic using python and related libraries to mapping and data visualization. So in this first post regarding beer mapping, we will walk through an interesting python library called Folium and another one called Geopandas.
+Recently, talking with friends and beer in hand, the topic came up about pint or "canya" prices in relation to bar locations in our hometown Girona. So I decided to start a little research on this topic using python and related libraries for mapping and data visualization. So in this first post regarding beer mapping, we will walk through an interesting python library called Folium and another one called Geopandas.
 
-Folium allows us to create interactive maps using leaflet.js, and makes it easier to bind manipulated data with Python and visualizations as markers on the map. In the other hand GeoPandas is a library to work with python data and combine the capabilites of pandas and shapely, providing geospatial operations in pandas and a high-level interface to multiple geometries to shapely.
+Folium allows us to create interactive maps using leaflet.js, and makes it easier to bind manipulated data with Python and visualizations as markers on the map. On the other hand GeoPandas is a library to work with python data and combine the capabilities of pandas and shapely, providing geospatial operations in pandas and a high-level interface to multiple geometries to shapely.
 
 ## Datasets
 
-Before start to draw maps, I will explain the used datasets. The URLs to repositories are specified in references part. So, to get all the bars I previously filtered all active economic activities in Girona from the list of activities and the outcome is the file "activitats2020_bars.csv", it contains all activities which match "bar" substring as activity name.
+Before starting to draw maps, I will explain the used datasets. The URLs to repositories are specified in the references part. So, to get all the bars I previously filtered all active economic activities in Girona from the list of activities and the outcome is the file "activitats2020_bars.csv", it contains all activities which match "bar" substring as activity name.
 
-Activities file (.csv) --> link to download file
+You can download the full [activities file (.csv)][ajuntament-de-girona-open-data-activities] from Girona Open Data.
 
-<img src='{{ site.url }}/images/posts/beer_mapping_part_1/activities_df_00.png'>
+<img src="{{ '/images/posts/beer_mapping_part_1/activities_df_00.png' | relative_url }}" alt="Table of the bar activities: description, name, address and coordinates">
 
 ## Display bar locations with points
 
-Here is the main component, lets breakdown it step by step.
+Here is the main component, let's break it down step by step.
 
 ```python
 import folium
@@ -58,7 +58,7 @@ map_girona.save('index.html')
 
 In order to have the points geometry data structure in our bars dataframe, the coordinates_to_point_activities method is created to convert the input string coordinates (lat, lon) from activities dataframe into floats. Then group as geometry Point objects, and insert them in geometry column into activities dataframe.
 
-The important aspects in this methods are the crs (coordinate reference system) and GeoDataFrame method. The first is a common projection of [WGS84 Latitude/Longitude](https://epsg.io/4326) which is a standard for use in cartography, geodesy, and satellite navigation. The second is a method from geopandas library that allows us to return an object with geometry column. In this case input parameters are the activities dataframe, the crs we are working with and we want the geometry object to have (4236) and geometry df bars_points_geometry, which is an array of Point objects.
+The important aspects in this method are the crs (coordinate reference system) and GeoDataFrame method. The first is a common projection of [WGS84 Latitude/Longitude](https://epsg.io/4326) which is a standard for use in cartography, geodesy, and satellite navigation. The second is a method from geopandas library that allows us to return an object with geometry column. In this case input parameters are the activities dataframe, the crs we are working with and we want the geometry object to have (4326) and geometry df bars_points_geometry, which is an array of Point objects.
 
 ```python
 def coordinates_to_point_activities(act_df):
@@ -77,7 +77,7 @@ def coordinates_to_point_activities(act_df):
     })
 
     bars_points_geometry = [Point(xy) for xy in zip(df.longitude, df.latitude)]
-    crs = {'init': 'epsg:4236'}
+    crs = {'init': 'epsg:4326'}
     bars_df_with_geometry = gpd.GeoDataFrame(act_df, crs=crs, geometry=bars_points_geometry)
 
     return bars_df_with_geometry
@@ -85,9 +85,9 @@ def coordinates_to_point_activities(act_df):
 
 So, here we have the output bars_df_with_geometry containing geometry column with all Point objects.
 
-<img src='{{ site.url }}/images/posts/beer_mapping_part_1/add_points_to_map_04.png'>
+<img src="{{ '/images/posts/beer_mapping_part_1/add_points_to_map_04.png' | relative_url }}" alt="The same table with a geometry column of points, marked in red">
 
-Then to make the exercise more real we are creating random prices between a range and inseting them into the bars_df.
+Then to make the exercise more real we are creating random prices between a range and inserting them into the bars_df.
 
 ```python
 def add_random_price_to_df(bars_df):
@@ -105,13 +105,13 @@ Next is the map object creation with folium.map, as you might have seen the inpu
 
 - center: center coordinates where the map will be focused
 - zoom_start: initial zoom level that the map will start
-- tiles: styiling that we will use for our map, in this case [Stamen Toner](http://maps.stamen.com/toner/#12/37.7706/-122.3782)
+- tiles: styling that we will use for our map, in this case Stamen Toner (since 2023 these maps are served by [Stadia Maps](https://docs.stadiamaps.com/guides/migrating-from-stamen-map-tiles/))
 
 ```python
 map_girona = folium.Map(location=center, zoom_start=13, tiles='Stamen Toner')
 ```
 
-And now points can be drawn into map with method add_points_to_map. It creates a circle marker with location and tooltip for each bar. As seen below there is also FeatureGroup method from folium which creates a filter by types of circle markers, in nexts steps in this post will be shown.
+And now points can be drawn into map with method add_points_to_map. It creates a circle marker with location and tooltip for each bar. As seen below there is also FeatureGroup method from folium which creates a filter by types of circle markers, as the next steps in this post will show.
 
 ```python
 def add_points_to_map(map, bars_df):
@@ -139,15 +139,15 @@ def add_points_to_map(map, bars_df):
     folium.LayerControl(collapsed=False).add_to(map)
 ```
 
-<img src='{{ site.url }}/images/posts/beer_mapping_part_1/add_points_to_map_00.png'>
+<img src="{{ '/images/posts/beer_mapping_part_1/add_points_to_map_00.png' | relative_url }}" alt="Map of Girona with a blue circle for each bar">
 
 In this second picture the tooltip with bar info is shown
 
-<img src='{{ site.url }}/images/posts/beer_mapping_part_1/add_points_to_map_02.png'>
+<img src="{{ '/images/posts/beer_mapping_part_1/add_points_to_map_02.png' | relative_url }}" alt="Zoomed map with a tooltip showing the name, description and price of one bar">
 
 ## Display bar locations colored by beer price
 
-To make the map more pretty and alive, we have added some colors to points regarding the beer price of the bar. With method add_colored_points_to_map, we create 4 diferent feature groups that will vary according to the beer price.
+To make the map more pretty and alive, we have added some colors to points regarding the beer price of the bar. With method add_colored_points_to_map, we create 4 different feature groups that will vary according to the beer price.
 
 ```python
 def add_colored_points_to_map(map, bars_df):
@@ -207,11 +207,11 @@ def add_colored_points_to_map(map, bars_df):
     folium.LayerControl(collapsed=False).add_to(map)
 ```
 
-<img src='{{ site.url }}/images/posts/beer_mapping_part_1/add_points_to_map_03.png'>
+<img src="{{ '/images/posts/beer_mapping_part_1/add_points_to_map_03.png' | relative_url }}" alt="Map of Girona with the bars coloured by beer price">
 
 ## Display bar locations with clusters
 
-And last but not least, the points will be clustered depending on the zoom level of the map. The only diference with the previous methods is that MarkerCluster method is used. It is a pluguin that provides beautiful and animated Marker Clustering functionality for map. The only handicap using this clustering method is that filtering by grup is not enabled.
+And last but not least, the points will be clustered depending on the zoom level of the map. The only difference with the previous methods is that MarkerCluster method is used. It is a plugin that provides beautiful and animated Marker Clustering functionality for map. The only handicap using this clustering method is that filtering by group is not enabled.
 
 ```python
 def add_clusters_to_map(map, bars_df):
@@ -264,9 +264,9 @@ def add_clusters_to_map(map, bars_df):
     folium.LayerControl(collapsed=False).add_to(map)
 ```
 
-<img src='{{ site.url }}/images/posts/beer_mapping_part_1/add_points_to_map_05.png'>
+<img src="{{ '/images/posts/beer_mapping_part_1/add_points_to_map_05.png' | relative_url }}" alt="Map of Girona with the bars grouped in numbered clusters">
 
-<img src='{{ site.url }}/images/posts/beer_mapping_part_1/add_points_to_map_06.png'>
+<img src="{{ '/images/posts/beer_mapping_part_1/add_points_to_map_06.png' | relative_url }}" alt="Zoomed map where the clusters split into smaller ones">
 
 ## References
 

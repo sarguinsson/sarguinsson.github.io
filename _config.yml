@@ -20,7 +20,7 @@ title: "The Sarguinsson's Spot"
 title_separator: "-"
 subtitle: # site tagline that appears below site title in masthead
 name: &name "Arnau Sargatal Prat"
-description: &description "some personal description"
+description: &description "I write software, coached basketball for 18 years, and once put every bar in Girona on a map."
 url: https://sarguinsson.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl: "" # the subpath of your site, e.g. "/blog"
 repository: "sarguinsson/sarguinsson.github.io"
@@ -254,9 +254,6 @@ whitelist:
 #  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
 #  - <base_path>/categories/my-awesome-category/index.html ~> path: /categories/
 #  - <base_path>/my-awesome-category/index.html ~> path: /
-category_archive:
-  type: liquid
-  path: /categories/
 tag_archive:
   type: liquid
   path: /tags/
@@ -279,41 +276,23 @@ compress_html:
   ignore:
     envs: development
 
-# Collections
-collections:
-  publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-
 # Defaults
 defaults:
+  # Picture shown when a page is shared; a page can set its own header.og_image
+  - scope:
+      path: ""
+    values:
+      header:
+        og_image: /images/social-card.png
   # _posts
   - scope:
       path: ""
       type: posts
     values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: false
-      share: true
-      related: true
+      layout: post
   # _pages
   - scope:
       path: ""
       type: pages
     values:
-      layout: single
-      author_profile: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
+      layout: spot

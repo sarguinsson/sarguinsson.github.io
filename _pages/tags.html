@@ -1,0 +1,16 @@
+---
+layout: spot
+title: Tags
+excerpt: "Every blog post, grouped by subject."
+permalink: /tags/
+---
+{% assign tags = site.tags | sort %}
+<section>
+  <div class="band">
+    {% for tag in tags %}
+      <h2 id="{{ tag[0] | slugify }}">{{ tag[0] }}</h2>
+      {% assign tagged = tag[1] %}{% include home/post-rows.html posts=tagged small=true %}
+    {% endfor %}
+    <p class="more"><a href="{{ '/archive/' | relative_url }}">All posts</a></p>
+  </div>
+</section>

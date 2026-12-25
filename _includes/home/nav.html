@@ -4,6 +4,7 @@
     <a href="{{ '/' | relative_url }}#projects">Projects</a>
     <a href="{% if page.url == '/' %}#coaching{% else %}{{ '/coaching/' | relative_url }}{% endif %}"{% if page.url == '/coaching/' %} aria-current="page"{% endif %}>Coaching</a>
     <a href="{{ '/' | relative_url }}#story">Story</a>
+    <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' or page.url == '/tags/' or page.collection == 'posts' %} aria-current="page"{% endif %}>Blog</a>
     <a href="{{ '/cv/' | relative_url }}"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>CV</a>
     <button type="button" id="theme" hidden>Night</button>
   </div>

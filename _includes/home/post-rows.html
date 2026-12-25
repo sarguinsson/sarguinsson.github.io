@@ -1,0 +1,11 @@
+<ol class="rows after-title">
+  {% for post in include.posts %}
+    <li>
+      <p><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time></p>
+      <div>
+        {% if include.small %}<h3>{% else %}<h2 class="rows__title">{% endif %}<a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if include.small %}</h3>{% else %}</h2>
+        <p>{{ post.excerpt | strip_html | strip | truncatewords: 40 }}</p>{% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ol>
