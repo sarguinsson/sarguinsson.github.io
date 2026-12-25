@@ -9,17 +9,17 @@ tags:
 toc: true
 ---
 
-Hi Guys! here I am again, this second post is the following part of the [Beer mapping part 1]({% link _posts/2022-01-02-beer-mapping-part1.md %}), where we played arround with points, colors and clusters. This time we will be looking on how to work with polygons and areas with python and how to interact points with the polygons objects.
+Hi Guys! here I am again, this second post is the following part of the [Beer mapping part 1]({% link _posts/2022-01-02-beer-mapping-part1.md %}), where we played around with points, colors and clusters. This time we will be looking on how to work with polygons and areas with python and how to interact points with the polygons objects.
 
 ## Datasets
 
 We will continue the work with the same activities file used in part 1, but a shapefile will be included for neighbourhood geometry data, the used file is a .shp provided by GOD ([Girona Open Data][ajuntament-de-girona-open-data-neighbouhoods]). This new dataset has the following structure:
 
-<img src='{{ site.url }}/images/posts/beer_mapping_part_2/nbh_df_00.png'>
+<img src="{{ '/images/posts/beer_mapping_part_2/nbh_df_00.png' | relative_url }}" alt="Table of the neighbourhoods with their area, perimeter and polygon">
 
 ## Display neighbourhood shapes
 
-So, lets put hands to work. Down here there is the main component.
+So, let's put hands to work. Down here there is the main component.
 
 ```python
 import folium
@@ -39,7 +39,7 @@ nbh_df = gpd.read_file(input_neighbourhoods)
 bars_df = helpers.coordinates_to_point_activities(act_df)
 
 # Transform geometries to a new coordinate reference system.
-nbh_df = nbh_df.to_crs(epsg=4236)
+nbh_df = nbh_df.to_crs(epsg=4326)
 
 # Insert random prices to bars
 bars_df_with_price = helpers.add_random_price_to_df(act_df)
@@ -82,9 +82,9 @@ map_girona.save('index.html')
 
 ```
 
-As you see, to align crs for bars and nbh dataframes, we had to transform it with to_crs method from geodataframe object, it allows us to transform geometries to a new coordinate reference system, in this case 4236.
+As you see, to align crs for bars and nbh dataframes, we had to transform it with to_crs method from geodataframe object, it allows us to transform geometries to a new coordinate reference system, in this case 4326.
 
-The next step is to locate bar points within the neighbourhood area and include them into bars df, for that I have created the methods get_neighborhoods_location and insert_neighbourhood_into_df, let get a look to the first one.
+The next step is to locate bar points within the neighbourhood area and include them into bars df, for that I have created the methods get_neighborhoods_location and insert_neighbourhood_into_df, let's take a look at the first one.
 
 With get_neighborhoods_location, we iterate for each nbh and look if the bar is inside the polygon area, to do that we use the .within method that belongs to the Polygon object and checks if a point is within a polygon. In our case, if belongs, we add it to a dictionary where bar name is the key and nbh the value.
 
@@ -126,23 +126,23 @@ def insert_neighbourhood_into_df(bars_df, nbh_bars_dict):
     return bars_df
 ```
 
-So until here if we dont apply any styling to our map with style_function it would look something like:
+So until here if we don't apply any styling to our map with style_function it would look something like:
 
-<img src='{{ site.url }}/images/posts/beer_mapping_part_2/add_nbh_shapes_to_map_00.png'>
+<img src="{{ '/images/posts/beer_mapping_part_2/add_nbh_shapes_to_map_00.png' | relative_url }}" alt="Map of Girona with the outline of each neighbourhood in blue">
 
 ## Display neighbourhoods with the amount of bars
 
-Let put some style on the map then! Next step is to group bars into hoods so we can have the total amount of bars per hood and do our calculations. In order to do that we group by nbh name with groupby df method which will give a df with the amount of bars per nbh and save it into new df that will be merged with the nbh_df.
+Let's put some style on the map then! Next step is to group bars into hoods so we can have the total amount of bars per hood and do our calculations. In order to do that we group by nbh name with groupby df method which will give a df with the amount of bars per nbh and save it into new df that will be merged with the nbh_df.
 
 Then the quote part is calculated and added into the nbh_geo_count_df for each nbh, and after that our df should be:
 
-<img src='{{ site.url }}/images/posts/beer_mapping_part_2/nbh_df_01.png'>
+<img src="{{ '/images/posts/beer_mapping_part_2/nbh_df_01.png' | relative_url }}" alt="Table of the neighbourhoods with the number and percentage of bars added">
 
-Now that we have our df ready with data lets put some style on the map. To do that we will be using the [branca.colormap](https://python-visualization.github.io/branca/colormap.html) from linear, it is a utility module for dealing with colormaps. It will be used for the styling function to fill the colors to he map and create the scale on the top right.
+Now that we have our df ready with data let's put some style on the map. To do that we will be using the [branca.colormap](https://python-visualization.github.io/branca/colormap.html) from linear, it is a utility module for dealing with colormaps. It will be used for the styling function to fill the colors to the map and create the scale on the top right.
 
-Then we create the GeoJson object to be plotted to map with the amount of bars per nbh df, style function and the tooltip parameters that we want, in this case name, location amount and amount %, finally and we add it to map. And the result is:
+Then we create the GeoJson object to be plotted to map with the amount of bars per nbh df, style function and the tooltip parameters that we want, in this case name, location amount and amount %, and finally we add it to map. And the result is:
 
-<img src='{{ site.url }}/images/posts/beer_mapping_part_2/add_nbh_shapes_to_map_01.png'>
+<img src="{{ '/images/posts/beer_mapping_part_2/add_nbh_shapes_to_map_01.png' | relative_url }}" alt="Map of Girona with the neighbourhoods coloured by number of bars">
 
 ## References
 

@@ -1,0 +1,45 @@
+---
+# Blog posts in the style of the home page.
+---
+{% assign words = content | strip_html | number_of_words %}<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 | default: "en" }}">
+  <head>
+    {% include home/head.html %}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="hero hero--page">
+      <div class="band">
+        {% include home/nav.html %}
+        <div class="hello">
+          <h1>{{ page.title }}</h1>
+          <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>, {{ words | divided_by: site.words_per_minute | at_least: 1 }} minute read</p>
+        </div>
+      </div>
+      {% include home/skyline.svg houses_only=true view="0 194 1440 296" %}
+    </header>
+
+    <main id="main">
+      <section>
+        <div class="band post">
+          {% if page.toc %}
+            <nav class="post__toc" aria-label="On this page">
+              <h2>On this page</h2>
+              {% include toc.html sanitize=true html=content h_min=2 h_max=2 skip_no_ids=true %}
+            </nav>
+          {% endif %}
+          <article class="post__body">
+            {{ content }}
+            <footer class="post__foot">
+              {% if page.tags.size > 0 %}<p>Tags: {% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
+              {% if page.previous %}<p>Previous post: <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title }}</a></p>{% endif %}
+              {% if page.next %}<p>Next post: <a href="{{ page.next.url | relative_url }}">{{ page.next.title }}</a></p>{% endif %}
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    {% include home/foot.html %}
+  </body>
+</html>
