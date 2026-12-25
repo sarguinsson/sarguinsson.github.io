@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<title>Girona's coloured houses on the river</title>
+<clipPath id="c"><rect width="32" height="32" rx="7"/></clipPath>
+<g clip-path="url(#c)">
+<path d="M0 0h32v32H0z" fill="#ffc83d"/>
+<path d="M2 12h9v14H2z" fill="#f0503c"/>
+<path d="M11 7h10v19H11z" fill="#fff"/>
+<path d="M21 14h9v12h-9z" fill="#e8743b"/>
+<path d="M1 10h10v3H1zM10 4h12v4H10zM21 12h10v3H21z" fill="#a8402b"/>
+<path d="M5 16h3v5H5zM14 11h4v4h-4zM14 18h4v4h-4zM24 18h3v4h-3z" fill="#1d1530"/>
+<path d="M0 25h32v7H0z" fill="#0e5c66"/>
+</g>
+</svg>
