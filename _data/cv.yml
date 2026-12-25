@@ -5,34 +5,62 @@ experience:
     role: Software developer and product owner
     place: The Project Group Informationstechnologie GmbH
   - years: 2018 to 2019
-    role: Junior CRM consultant
-    place: Birchman Group, VISEO
+    role: CRM consultant
+    place: VISEO
   - years: 2016 to 2018
     role: Technical architect
     place: Citylift Ascensors SA
-  - years: 2015 to 2016
-    role: Technical architect (maître d'oeuvre)
+  - years: 2015
+    role: Freelance technical architect (maître d'oeuvre)
     place: EPC SARL, Perpignan
-  - years: 2015 to 2016
-    role: Technical architect (maître d'oeuvre)
+  - years: 2015
+    role: Freelance technical architect (maître d'oeuvre)
     place: CIME SARL, Perpignan
   - years: 2014
-    role: Software engineering intern
+    role: Computer engineer, systems department
     place: Miquel Alimentació Grup SA
   - years: 2013
     role: Technical architect
     place: Estudi d'Arquitectura R. Fina
   - years: 2012
-    role: Technical architecture intern
+    role: Technical architect
     place: Buildaur, Auroville, India
 
 education:
   - years: 2013 to 2018
-    title: Degree in Software Engineering
+    title: Degree in Computer Engineering
     place: Universitat Oberta de Catalunya
   - years: 2008 to 2012
     title: Diploma in Building Engineering
-    place: Escola Politècnica Superior, Girona
+    place: Universitat de Girona
+
+courses:
+  - years: 2015 to 2016
+    title: Data Science Specialization (online)
+    place: Johns Hopkins University
+  - years: 2015
+    title: TechniCity, smart cities and urban analysis (online)
+    place: The Ohio State University
+  - years: 2015
+    title: CAD and Revit specialisation
+    place: Universitat Politècnica de Catalunya
+
+certifications:
+  - years: August 2026
+    title: "Microsoft 365 Certified: Copilot and Agent Administration Fundamentals"
+    place: Microsoft
+  - years: July 2026
+    title: "Microsoft Certified: Azure AI Fundamentals"
+    place: Microsoft
+  - years: January 2025
+    title: "Microsoft Certified: Azure Fundamentals"
+    place: Microsoft
+  - years: December 2023
+    title: Professional Scrum Product Owner I (PSPO I)
+    place: Scrum.org
+  - years: July 2022
+    title: Professional Scrum Master I (PSM I)
+    place: Scrum.org
 
 languages:
   - name: Catalan
@@ -40,9 +68,11 @@ languages:
   - name: Spanish
     level: Native
   - name: English
-    level: Very fluent (B2)
+    level: Full professional proficiency
   - name: French
-    level: Medium
+    level: Limited working proficiency
+  - name: Italian
+    level: Basic
 
 skills:
   - name: Programming
@@ -54,7 +84,7 @@ skills:
   - name: Project types
     items: Portfolio, resource and project management, pharma, paper industry, banking (loyalty)
   - name: Ways of working
-    items: Scrum (PSM I)
+    items: Scrum (PSM I, PSPO I)
 
 more:
   - Web applications for collecting, managing and visualising data.
