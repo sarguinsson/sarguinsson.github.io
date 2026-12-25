@@ -139,6 +139,7 @@ section { padding-block: clamp(48px, 6vw, 88px); }
 .hero--page .skyline { height: clamp(150px, 20.6vw, 380px); margin-top: 0; }
 .nav [aria-current] { text-decoration: underline; text-decoration-thickness: 3px; }
 .after-title { margin-top: clamp(28px, 3vw, 44px); }
+.rows + h2 { margin-top: clamp(40px, 4vw, 64px); }
 .rows { padding: 0; list-style: none; }
 .rows li { display: flex; flex-wrap: wrap; gap: 6px 24px; padding-block: 18px; border-top: 2px solid color-mix(in srgb, currentColor 25%, transparent); }
 .rows h3 { flex: 0 0 200px; line-height: 1.2; }

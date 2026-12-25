@@ -35,6 +35,22 @@ excerpt: "Software developer and product owner at The Project Group, and a build
     </div>
   </div>
 </section>
+<section>
+  <div class="band">
+    <h2>Certifications</h2>
+    <ol class="rows after-title">
+      {% for cert in cv.certifications %}
+        <li><h3>{{ cert.years }}</h3><div><p><strong>{{ cert.title }}</strong> <span>{{ cert.place }}</span></p></div></li>
+      {% endfor %}
+    </ol>
+    <h2>Courses</h2>
+    <ol class="rows after-title">
+      {% for course in cv.courses %}
+        <li><h3>{{ course.years }}</h3><div><p><strong>{{ course.title }}</strong> <span>{{ course.place }}</span></p></div></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
 <section class="skills">
   <div class="band">
     <h2>Software skills</h2>
